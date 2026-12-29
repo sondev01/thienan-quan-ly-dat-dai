@@ -1,0 +1,16 @@
+{
+  "name": "thienan-quan-ly-dat-dai",
+  "owner": {
+    "name": "Phòng Quản lý Đất đai"
+  },
+  "metadata": {
+    "description": "Skill theo vị trí của Phòng Quản lý Đất đai: 3 skill nghiệp vụ và 1 skill ghi góp ý."
+  },
+  "plugins": [
+    {
+      "name": "thienan-quan-ly-dat-dai",
+      "source": "./",
+      "description": "Skill theo vị trí của Phòng Quản lý Đất đai: 3 skill nghiệp vụ và 1 skill ghi góp ý."
+    }
+  ]
+}
